@@ -1,0 +1,56 @@
+# ============================================
+# Enterprise Document Intelligence - Git Ignore
+# ============================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# --- Virtual Environment ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Environment Variables ---
+.env
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Project Data ---
+data/documents/*
+data/faiss_index/*
+!data/documents/.gitkeep
+!data/faiss_index/.gitkeep
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Testing ---
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Distribution ---
+*.tar.gz
+*.zip
+
+# --- Jupyter (if used for prototyping) ---
+.ipynb_checkpoints/
